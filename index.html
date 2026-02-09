@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sumiê Tattoo — Arte autoral inspirada no sumiê japonês</title>
+  <meta name="description" content="Tatuagens, pinturas e murais autorais inspirados no sumiê japonês. Peças exclusivas criadas em entrevista individual." />
+  <meta name="theme-color" content="#0b0b0c" />
+
+  <link rel="preload" href="assets/fonts/sans-minimal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/serif-artistic.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/base.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/hero.css" />
+  <link rel="stylesheet" href="assets/css/gallery.css" />
+  <link rel="stylesheet" href="assets/css/simulator.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css" />
+</head>
+
+<body>
+  <!-- LOADER -->
+  <div class="loader" data-loader aria-hidden="false">
+    <div class="loader-inner">
+      <div class="loader-ink"></div>
+      <div class="loader-type">
+        <div class="loader-mark">Sumiê</div>
+        <div class="loader-sub">Arte autoral • Tattoo • Murais</div>
+      </div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- CURSOR ARTÍSTICO -->
+  <div class="art-cursor" data-cursor aria-hidden="true">
+    <div class="dot"></div>
+    <div class="ring"></div>
+  </div>
+
+  <!-- BG TEXTURE -->
+  <div class="bg-texture" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header class="header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Sumiê Tattoo">
+        <span class="brand-mark">Sumiê</span>
+        <span class="brand-sub">Tattoo</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação">
+        <a href="#portfolio">Portfólio</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#processo">Processo</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="#simulador" data-magnetic>Pré-visualizar</a>
+        <a class="btn btn-solid" href="#" data-whats data-magnetic>Agendar</a>
+        <button class="burger" data-burger aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile" data-mobile>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#simulador">Simulador</a>
+      <a href="#processo">Processo</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn-solid mobile-btn" href="#" data-whats>Agendar no WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" data-parallax="0.12">
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/img/hero/hero-bg.webp">
+          <source src="assets/video/hero-loop.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="kicker reveal" data-reveal>
+            <span class="kicker-dot"></span>
+            Arte autoral inspirada no sumiê japonês
+          </div>
+
+          <h1 class="hero-title reveal" data-reveal>
+            Tatuagens que parecem
+            <span class="ink">pintura</span>.
+          </h1>
+
+          <p class="hero-text reveal" data-reveal>
+            Peças exclusivas criadas em entrevista individual — traço orgânico, textura de tinta e composição autoral.
+          </p>
+
+          <div class="hero-actions reveal" data-reveal>
+            <a class="btn btn-solid" href="#portfolio" data-magnetic>Ver portfólio</a>
+            <a class="btn btn-ghost" href="#simulador" data-magnetic>Testar no corpo</a>
+          </div>
+
+          <div class="hero-stats reveal" data-reveal>
+            <div class="stat">
+              <div class="stat-n">Autoral</div>
+              <div class="stat-l">Sem flash repetido</div>
+            </div>
+            <div class="stat">
+              <div class="stat-n">Sumiê</div>
+              <div class="stat-l">Textura de tinta</div>
+            </div>
+            <div class="stat">
+              <div class="stat-n">Projeto</div>
+              <div class="stat-l">Entrevista + desenho</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal" data-reveal>
+          <div class="paper-card">
+            <img src="assets/img/textures/paper.webp" alt="" class="paper" />
+            <div class="paper-ink" aria-hidden="true"></div>
+            <div class="paper-caption">
+              <span>Composição</span>
+              <strong>equilíbrio • vazio • gesto</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true">
+        <span class="mouse"></span>
+        <span class="label">Role</span>
+      </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow reveal" data-reveal>Portfólio</div>
+          <h2 class="h2 reveal" data-reveal>Traço, textura e composição.</h2>
+          <p class="p reveal" data-reveal>
+            Seleção de tattoos e artes. Clique para abrir em tela cheia.
+          </p>
+        </div>
+
+        <div class="gallery" data-gallery>
+          <button class="g-card reveal" data-reveal data-img="assets/img/tattoos/tattoo-01.webp" aria-label="Abrir tattoo 01">
+            <img src="assets/img/tattoos/tattoo-01.webp" alt="Tattoo sumiê 01" loading="lazy">
+            <span class="g-tag">Sumiê</span>
+          </button>
+
+          <button class="g-card reveal" data-reveal data-img="assets/img/tattoos/tattoo-02.webp" aria-label="Abrir tattoo 02">
+            <img src="assets/img/tattoos/tattoo-02.webp" alt="Tattoo sumiê 02" loading="lazy">
+            <span class="g-tag">Traço</span>
+          </button>
+
+          <button class="g-card reveal" data-reveal data-img="assets/img/tattoos/tattoo-03.webp" aria-label="Abrir tattoo 03">
+            <img src="assets/img/tattoos/tattoo-03.webp" alt="Tattoo sumiê 03" loading="lazy">
+            <span class="g-tag">Textura</span>
+          </button>
+
+          <button class="g-card reveal" data-reveal data-img="assets/img/tattoos/tattoo-04.webp" aria-label="Abrir tattoo 04">
+            <img src="assets/img/tattoos/tattoo-04.webp" alt="Tattoo sumiê 04" loading="lazy">
+            <span class="g-tag">Autoral</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIMULADOR -->
+    <section class="section alt" id="simulador">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow reveal" data-reveal>Simulador</div>
+          <h2 class="h2 reveal" data-reveal>Veja a tattoo no corpo antes.</h2>
+          <p class="p reveal" data-reveal>
+            Escolha uma arte e um local. A aplicação tem textura e animação de “máquina passando”.
+          </p>
+        </div>
+
+        <div class="sim">
+          <aside class="sim-panel reveal" data-reveal>
+            <div class="sim-block">
+              <div class="sim-title">1) Escolha a tattoo</div>
+              <div class="tat-grid" data-tat-grid>
+                <!-- preenchido via tattoos.json -->
+              </div>
+            </div>
+
+            <div class="sim-block">
+              <div class="sim-title">2) Escolha o local</div>
+              <div class="chip-row" data-loc-chips>
+                <button class="chip is-active" data-loc="shoulder">Ombro</button>
+                <button class="chip" data-loc="arm">Braço</button>
+                <button class="chip" data-loc="chest">Peito</button>
+                <button class="chip" data-loc="back">Costas</button>
+              </div>
+            </div>
+
+            <div class="sim-block">
+              <div class="sim-title">3) Ajustes finos</div>
+              <div class="controls">
+                <label class="ctl">
+                  <span>Opacidade</span>
+                  <input type="range" min="0.15" max="0.95" value="0.75" step="0.01" data-opacity />
+                </label>
+                <label class="ctl">
+                  <span>Tamanho</span>
+                  <input type="range" min="0.10" max="3.50" value="1.00" step="0.01" data-scale />
+                </label>
+                <label class="ctl">
+                  <span>Rotação</span>
+                  <input type="range" min="-35" max="35" value="0" step="1" data-rot />
+                </label>
+              </div>
+            </div>
+
+            <div class="sim-actions">
+              <button class="btn btn-solid" data-apply data-magnetic>Aplicar (animação)</button>
+              <button class="btn btn-ghost" data-reset data-magnetic>Limpar</button>
+            </div>
+
+            <div class="sim-note">
+              Dica: use artes com fundo transparente (PNG) para ficar mais realista.
+            </div>
+          </aside>
+
+          <div class="sim-stage reveal" data-reveal>
+                <div class="stage-top">
+                <div class="badge">Preview</div>
+
+                <div class="stage-controls">
+                    <div class="toggle" data-gender-toggle>
+                    <button class="tog is-active" data-gender="female" type="button">Feminino</button>
+                    <button class="tog" data-gender="male" type="button">Masculino</button>
+                    </div>
+                    <div class="stage-hint">Arraste a tattoo no corpo</div>
+                </div>
+                </div>
+
+
+            <div class="canvas-wrap" data-canvas-wrap>
+              <img class="body-img" data-body src="assets/img/body/body-front.png" alt="Modelo corporal" />
+              <canvas class="sim-canvas" width="900" height="1200" data-canvas></canvas>
+
+              <div class="needle" data-needle aria-hidden="true">
+                <div class="needle-tip"></div>
+                <div class="needle-body"></div>
+              </div>
+            </div>
+
+            <div class="stage-bottom">
+              <button class="mini" data-view="front">Frente</button>
+              <button class="mini" data-view="back">Costas</button>
+              <button class="mini" data-view="arm">Braço</button>
+              <button class="mini" data-view="chest">Peito</button>
+              <button class="mini" data-view="shoulder">Ombro</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESSO -->
+    <section class="section" id="processo">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow reveal" data-reveal>Processo</div>
+          <h2 class="h2 reveal" data-reveal>Do briefing ao traço final.</h2>
+        </div>
+
+        <div class="steps">
+          <article class="card reveal" data-reveal>
+            <h3>Entrevista</h3>
+            <p>Referências, intenção, local do corpo e composição.</p>
+          </article>
+          <article class="card reveal" data-reveal>
+            <h3>Composição</h3>
+            <p>Equilíbrio sumiê: gesto, vazio, contraste e textura.</p>
+          </article>
+          <article class="card reveal" data-reveal>
+            <h3>Aplicação</h3>
+            <p>Execução com foco em movimento e organicidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section alt" id="sobre">
+      <div class="container about">
+        <div class="about-media reveal" data-reveal>
+          <img src="assets/img/studio/studio-01.webp" alt="Estúdio" loading="lazy" />
+        </div>
+
+        <div class="about-copy">
+          <div class="eyebrow reveal" data-reveal>Sobre</div>
+          <h2 class="h2 reveal" data-reveal>Arte que respira.</h2>
+          <p class="p reveal" data-reveal>
+            Tatuagens, pinturas e murais autorais inspirados no sumiê japonês, com peças exclusivas criadas em entrevista individual.
+          </p>
+
+          <div class="about-cards">
+            <div class="mini-card reveal" data-reveal>
+              <strong>Autoral</strong>
+              <span>projeto exclusivo</span>
+            </div>
+            <div class="mini-card reveal" data-reveal>
+              <strong>Textura</strong>
+              <span>tinta + gesto</span>
+            </div>
+            <div class="mini-card reveal" data-reveal>
+              <strong>Direção</strong>
+              <span>composição guiada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section" id="contato">
+      <div class="container">
+        <div class="cta reveal" data-reveal>
+          <div>
+            <div class="eyebrow">Contato</div>
+            <h2 class="h2">Vamos criar sua peça?</h2>
+            <p class="p">Clique para agendar entrevista e enviar referências.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-solid" href="#" data-whats data-magnetic>Agendar no WhatsApp</a>
+            <a class="btn btn-ghost" href="#" data-ig data-magnetic>Ver Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="foot-left">
+          <div class="brand small">
+            <span class="brand-mark">Sumiê</span>
+            <span class="brand-sub">Tattoo</span>
+          </div>
+          <div class="muted">© <span data-year></span> • Arte autoral inspirada no sumiê japonês.</div>
+        </div>
+
+        <div class="foot-right">
+          <a class="soc" href="#" data-ig aria-label="Instagram">
+            <img src="assets/svg/instagram.svg" alt="" />
+          </a>
+          <a class="soc" href="#" data-whats aria-label="WhatsApp">
+            <img src="assets/svg/whatsapp.svg" alt="" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- MODAL GALLERY -->
+  <div class="modal" data-modal aria-hidden="true">
+    <button class="modal-x" data-modal-close aria-label="Fechar">×</button>
+    <img class="modal-img" data-modal-img alt="Imagem em tela cheia" />
+  </div>
+
+  <script src="assets/js/loader.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/scroll-animations.js"></script>
+  <script src="assets/js/parallax.js"></script>
+  <script src="assets/js/gallery.js"></script>
+  <script src="assets/js/tattoo-mapper.js"></script>
+  <script src="assets/js/simulator.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

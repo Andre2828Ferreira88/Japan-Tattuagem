@@ -1,0 +1,57 @@
+.gallery{
+  display:grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap:12px;
+  margin-top:18px;
+}
+.g-card{
+  position:relative;
+  border-radius: 22px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.10);
+  background: rgba(255,255,255,.05);
+  cursor:pointer;
+  transition: transform .45s var(--ease), border-color .45s var(--ease);
+}
+.g-card:hover{transform:translateY(-3px); border-color: rgba(214,31,42,.35)}
+.g-card img{
+  width:100%; height:260px;
+  object-fit:cover;
+  filter: contrast(1.05) saturate(.96);
+  transform: scale(1.02);
+}
+.g-tag{
+  position:absolute; left:12px; top:12px;
+  background: rgba(11,11,12,.55);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:999px;
+  padding:6px 10px;
+  font-size:12px;
+  color:rgba(255,255,255,.78);
+}
+
+.modal{
+  position:fixed; inset:0;
+  background: rgba(0,0,0,.78);
+  display:none;
+  place-items:center;
+  z-index:50;
+  padding:28px;
+}
+.modal.is-open{display:grid}
+.modal-img{
+  max-width:min(980px, 100%);
+  max-height: 86vh;
+  border-radius: 24px;
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow: 0 30px 90px rgba(0,0,0,.65);
+}
+.modal-x{
+  position:absolute; top:16px; right:16px;
+  width:44px;height:44px;border-radius:14px;
+  background: rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.12);
+  color:#fff;
+  font-size:26px;
+  cursor:pointer;
+}

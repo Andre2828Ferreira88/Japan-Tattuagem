@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": "t1",
+      "name": "Tigre Sumiê",
+      "tag": "Sumiê",
+      "thumb": "assets/img/tattoos/tattoo-01.webp",
+      "src": "assets/img/tattoos/tattoo-01.webp"
+    },
+    {
+      "id": "t2",
+      "name": "Galo & Sol",
+      "tag": "Textura",
+      "thumb": "assets/img/tattoos/tattoo-02.webp",
+      "src": "assets/img/tattoos/tattoo-02.webp"
+    },
+    {
+      "id": "t3",
+      "name": "Caligrafia",
+      "tag": "Traço",
+      "thumb": "assets/img/tattoos/tattoo-03.webp",
+      "src": "assets/img/tattoos/tattoo-03.webp"
+    },
+    {
+      "id": "t4",
+      "name": "Arte Autor",
+      "tag": "Autoral",
+      "thumb": "assets/img/tattoos/tattoo-04.webp",
+      "src": "assets/img/tattoos/tattoo-04.webp"
+    }
+  ]
+}

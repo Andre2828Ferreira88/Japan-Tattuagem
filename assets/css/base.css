@@ -1,0 +1,89 @@
+@font-face{
+  font-family:"SansMinimal";
+  src:url("../fonts/sans-minimal.woff2") format("woff2");
+  font-display:swap;
+}
+@font-face{
+  font-family:"SerifArt";
+  src:url("../fonts/serif-artistic.woff2") format("woff2");
+  font-display:swap;
+}
+
+body{
+  background: radial-gradient(1200px 900px at 10% -10%, rgba(214,31,42,.14), transparent 55%),
+              radial-gradient(1000px 800px at 90% 0%, rgba(255,255,255,.07), transparent 60%),
+              var(--bg);
+  color:var(--text);
+  font-family:"SansMinimal", var(--sans);
+  letter-spacing:.2px;
+  overflow-x:hidden;
+}
+
+.container{
+  width:min(var(--max), calc(100% - 44px));
+  margin-inline:auto;
+}
+
+.bg-texture{
+  position:fixed; inset:0;
+  background:
+    url("../img/textures/noise.webp") repeat,
+    radial-gradient(900px 700px at 30% 10%, rgba(255,255,255,.05), transparent 60%);
+  opacity:.08;
+  pointer-events:none;
+  mix-blend-mode:overlay;
+  z-index:0;
+}
+
+.section{
+  position:relative;
+  padding: 86px 0;
+  z-index:1;
+}
+.section.alt{
+  background: linear-gradient(180deg, transparent, rgba(255,255,255,.03), transparent);
+}
+
+.section-head{max-width:740px; margin-bottom:26px}
+.eyebrow{
+  display:inline-flex; gap:10px; align-items:center;
+  color:var(--muted);
+  font-size:12px; text-transform:uppercase; letter-spacing:.22em;
+}
+.h2{
+  font-family:"SerifArt", var(--serif);
+  font-size: clamp(28px, 3.2vw, 44px);
+  line-height:1.06;
+  margin:10px 0 10px;
+}
+.p{color:var(--muted); font-size:15px; line-height:1.65; margin:0}
+
+.footer{
+  border-top:1px solid var(--line);
+  padding:26px 0;
+}
+.footer-inner{
+  display:flex; align-items:center; justify-content:space-between; gap:18px;
+}
+.muted{color:var(--muted2); font-size:13px}
+
+.brand{display:flex; gap:10px; align-items:baseline}
+.brand-mark{
+  font-family:"SerifArt", var(--serif);
+  font-size:20px; letter-spacing:.02em;
+}
+.brand-sub{
+  font-size:12px; color:var(--muted);
+  text-transform:uppercase; letter-spacing:.22em;
+}
+.brand.small .brand-mark{font-size:18px}
+
+.soc{
+  width:42px;height:42px;border-radius:14px;
+  display:grid;place-items:center;
+  background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.10);
+  transition:transform .35s var(--ease), background .35s var(--ease);
+}
+.soc:hover{transform:translateY(-2px); background:rgba(255,255,255,.10)}
+.soc img{width:18px;height:18px; opacity:.85}
